@@ -1,0 +1,39 @@
+# Django核心
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.0
+django-filter==23.3
+
+# 数据库
+psycopg2-binary==2.9.9
+dj-database-url==2.1.0
+
+# 认证和安全
+djangorestframework-simplejwt==5.3.0
+django-allauth==0.57.0
+cryptography==41.0.5
+
+# 文件处理
+django-storages==1.14.2
+boto3==1.29.7
+Pillow==10.1.0
+
+# 支付
+alipay-sdk-python==3.7.6
+wechatpy==1.8.18
+
+# WebSocket
+channels==4.0.0
+channels-redis==4.1.0
+daphne==4.0.0
+
+# 工具
+python-dotenv==1.0.0
+celery==5.3.4
+redis==5.0.1
+
+# API文档
+drf-yasg==1.21.7
+
+# 开发工具
+django-debug-toolbar==4.2.0
